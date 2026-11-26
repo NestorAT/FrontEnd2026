@@ -30,7 +30,7 @@ header > nav > ul {
     list-style-type: none;
     margin-bottom: 10px;
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-between;
 }
 
 #my-projects > div {
