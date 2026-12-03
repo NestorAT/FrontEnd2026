@@ -1,0 +1,11 @@
+.product-grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 200px 1fr;
+}
+
+.product{
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
